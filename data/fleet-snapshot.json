@@ -1,6 +1,6 @@
 {
   "mode": "recorded",
-  "generatedAt": "2026-11-24T14:57:54.936Z",
+  "generatedAt": "2026-12-20T22:27:55.208Z",
   "windowHours": 24,
   "agents": [
     {
@@ -30,8 +30,8 @@
       ],
       "branch": "main",
       "dirty": 0,
-      "state": "waiting",
-      "stateDetail": "turn finished — a human decides next",
+      "state": "parked",
+      "stateDetail": "no activity for 26 days",
       "lastActiveAt": "2026-11-24T02:19:45.560Z",
       "sessions": [
         {
@@ -42,8 +42,8 @@
           "branch": "claude/plugin-ecosystem-research-1e6b19",
           "startedAt": "2026-09-15T04:30:02.648Z",
           "lastActiveAt": "2026-11-24T02:19:45.560Z",
-          "state": "waiting",
-          "stateDetail": "turn finished — a human decides next",
+          "state": "parked",
+          "stateDetail": "no activity for 26 days",
           "events": 451,
           "subagents": 6,
           "work": {
@@ -67,8 +67,8 @@
           "branch": "claude/financial-app-roadmap-2e6244",
           "startedAt": "2026-08-04T04:36:38.841Z",
           "lastActiveAt": "2026-11-23T15:12:35.105Z",
-          "state": "waiting",
-          "stateDetail": "stopped mid-work — last event was a tool result",
+          "state": "parked",
+          "stateDetail": "no activity for 27 days",
           "events": 149,
           "subagents": 2,
           "work": {
@@ -89,8 +89,8 @@
           "branch": "main",
           "startedAt": "2026-09-09T06:37:15.042Z",
           "lastActiveAt": "2026-11-23T15:12:34.637Z",
-          "state": "waiting",
-          "stateDetail": "turn finished — a human decides next",
+          "state": "parked",
+          "stateDetail": "no activity for 27 days",
           "events": 312,
           "subagents": 6,
           "work": {
@@ -114,7 +114,7 @@
           "startedAt": "2026-09-25T06:50:49.963Z",
           "lastActiveAt": "2026-11-19T19:25:43.278Z",
           "state": "parked",
-          "stateDetail": "no activity for 4 days",
+          "stateDetail": "no activity for 31 days",
           "events": 1565,
           "subagents": 3,
           "work": {
@@ -139,7 +139,7 @@
           "startedAt": "2026-07-29T22:30:32.121Z",
           "lastActiveAt": "2026-11-19T19:17:55.701Z",
           "state": "parked",
-          "stateDetail": "no activity for 4 days",
+          "stateDetail": "no activity for 31 days",
           "events": 1369,
           "subagents": 5,
           "work": {
@@ -166,7 +166,7 @@
           "startedAt": "2026-09-02T04:16:38.443Z",
           "lastActiveAt": "2026-11-19T19:17:32.154Z",
           "state": "parked",
-          "stateDetail": "no activity for 4 days",
+          "stateDetail": "no activity for 31 days",
           "events": 1134,
           "subagents": 11,
           "work": {
@@ -190,7 +190,7 @@
           "startedAt": "2026-10-08T21:16:20.593Z",
           "lastActiveAt": "2026-11-19T13:37:36.608Z",
           "state": "parked",
-          "stateDetail": "no activity for 5 days",
+          "stateDetail": "no activity for 31 days",
           "events": 2295,
           "subagents": 5,
           "work": {
@@ -215,7 +215,7 @@
           "startedAt": "2026-09-04T07:06:51.329Z",
           "lastActiveAt": "2026-11-19T13:37:36.366Z",
           "state": "parked",
-          "stateDetail": "no activity for 5 days",
+          "stateDetail": "no activity for 31 days",
           "events": 1582,
           "subagents": 5,
           "work": {
@@ -240,7 +240,7 @@
           "startedAt": "2026-07-31T00:56:41.900Z",
           "lastActiveAt": "2026-11-19T03:47:58.112Z",
           "state": "parked",
-          "stateDetail": "no activity for 5 days",
+          "stateDetail": "no activity for 31 days",
           "events": 619,
           "subagents": 0,
           "work": {
@@ -269,7 +269,7 @@
           "startedAt": "2026-07-29T23:47:15.312Z",
           "lastActiveAt": "2026-11-19T03:47:56.954Z",
           "state": "parked",
-          "stateDetail": "no activity for 5 days",
+          "stateDetail": "no activity for 31 days",
           "events": 399,
           "subagents": 0,
           "work": {
@@ -292,7 +292,7 @@
           "startedAt": "2026-07-22T21:22:24.635Z",
           "lastActiveAt": "2026-11-19T03:47:51.807Z",
           "state": "parked",
-          "stateDetail": "no activity for 5 days",
+          "stateDetail": "no activity for 31 days",
           "events": 249,
           "subagents": 0,
           "work": {
@@ -318,7 +318,7 @@
           "startedAt": "2026-09-24T16:14:47.134Z",
           "lastActiveAt": "2026-11-19T03:47:51.186Z",
           "state": "parked",
-          "stateDetail": "no activity for 5 days",
+          "stateDetail": "no activity for 31 days",
           "events": 966,
           "subagents": 7,
           "work": {
@@ -379,7 +379,7 @@
       "branch": "main",
       "dirty": 2,
       "state": "parked",
-      "stateDetail": "no activity for 4 days",
+      "stateDetail": "no activity for 31 days",
       "lastActiveAt": "2026-11-19T19:47:03.530Z",
       "sessions": [
         {
@@ -390,7 +390,7 @@
           "startedAt": "2026-07-08T01:52:11.909Z",
           "lastActiveAt": "2026-11-19T19:47:03.530Z",
           "state": "parked",
-          "stateDetail": "no activity for 4 days",
+          "stateDetail": "no activity for 31 days",
           "events": 139,
           "subagents": 0,
           "work": {
@@ -417,7 +417,7 @@
           "startedAt": "2026-06-28T02:49:56.024Z",
           "lastActiveAt": "2026-11-19T19:42:57.842Z",
           "state": "parked",
-          "stateDetail": "no activity for 4 days",
+          "stateDetail": "no activity for 31 days",
           "events": 265,
           "subagents": 0,
           "work": {
@@ -440,7 +440,7 @@
           "startedAt": "2026-07-25T17:21:54.893Z",
           "lastActiveAt": "2026-11-19T19:36:56.029Z",
           "state": "parked",
-          "stateDetail": "no activity for 4 days",
+          "stateDetail": "no activity for 31 days",
           "events": 1938,
           "subagents": 8,
           "work": {
@@ -466,7 +466,7 @@
           "startedAt": "2026-07-06T17:30:10.008Z",
           "lastActiveAt": "2026-11-19T19:25:42.055Z",
           "state": "parked",
-          "stateDetail": "no activity for 4 days",
+          "stateDetail": "no activity for 31 days",
           "events": 31,
           "subagents": 0,
           "work": {
@@ -489,7 +489,7 @@
           "startedAt": "2026-07-03T21:27:59.620Z",
           "lastActiveAt": "2026-11-19T19:17:56.059Z",
           "state": "parked",
-          "stateDetail": "no activity for 4 days",
+          "stateDetail": "no activity for 31 days",
           "events": 551,
           "subagents": 0,
           "work": {
@@ -518,7 +518,7 @@
           "startedAt": "2026-07-02T18:03:35.544Z",
           "lastActiveAt": "2026-11-19T03:47:55.765Z",
           "state": "parked",
-          "stateDetail": "no activity for 5 days",
+          "stateDetail": "no activity for 31 days",
           "events": 500,
           "subagents": 0,
           "work": {
@@ -543,9 +543,9 @@
           "titleSource": "prompt",
           "branch": "main",
           "startedAt": "2026-07-08T07:29:06.891Z",
-          "lastActiveAt": "2026-11-15T03:27:21.375Z",
+          "lastActiveAt": "2026-11-18T03:28:14.779Z",
           "state": "parked",
-          "stateDetail": "no activity for 9 days",
+          "stateDetail": "no activity for 32 days",
           "events": 108,
           "subagents": 0,
           "work": {
@@ -565,9 +565,9 @@
           "titleSource": "prompt",
           "branch": "main",
           "startedAt": "2026-07-08T04:49:25.834Z",
-          "lastActiveAt": "2026-11-15T03:27:21.375Z",
+          "lastActiveAt": "2026-11-18T03:28:14.779Z",
           "state": "parked",
-          "stateDetail": "no activity for 9 days",
+          "stateDetail": "no activity for 32 days",
           "events": 236,
           "subagents": 2,
           "work": {
@@ -587,9 +587,9 @@
           "titleSource": "prompt",
           "branch": "feat/data-sources",
           "startedAt": "2026-06-29T02:29:45.292Z",
-          "lastActiveAt": "2026-11-15T03:27:21.375Z",
+          "lastActiveAt": "2026-11-18T03:28:14.779Z",
           "state": "parked",
-          "stateDetail": "no activity for 9 days",
+          "stateDetail": "no activity for 32 days",
           "events": 70,
           "subagents": 1,
           "work": {
@@ -609,9 +609,9 @@
           "titleSource": "prompt",
           "branch": "main",
           "startedAt": "2026-06-28T21:04:10.019Z",
-          "lastActiveAt": "2026-11-15T03:27:21.375Z",
+          "lastActiveAt": "2026-11-18T03:28:14.779Z",
           "state": "parked",
-          "stateDetail": "no activity for 9 days",
+          "stateDetail": "no activity for 32 days",
           "events": 1130,
           "subagents": 4,
           "work": {
@@ -638,9 +638,9 @@
           "worktree": "gallant-heyrovsky-e3a209",
           "branch": "claude/gallant-heyrovsky-e3a209",
           "startedAt": "2026-07-04T16:05:00.016Z",
-          "lastActiveAt": "2026-11-15T03:27:21.375Z",
+          "lastActiveAt": "2026-11-18T03:28:14.779Z",
           "state": "parked",
-          "stateDetail": "no activity for 9 days",
+          "stateDetail": "no activity for 32 days",
           "events": 445,
           "subagents": 1,
           "work": {
@@ -661,9 +661,9 @@
           "worktree": "magical-northcutt-aa329a",
           "branch": "claude/brave-shaw-b41ba8",
           "startedAt": "2026-07-14T17:14:17.616Z",
-          "lastActiveAt": "2026-11-15T03:27:21.375Z",
+          "lastActiveAt": "2026-11-18T03:28:14.779Z",
           "state": "parked",
-          "stateDetail": "no activity for 9 days",
+          "stateDetail": "no activity for 32 days",
           "events": 507,
           "subagents": 3,
           "work": {
@@ -726,7 +726,7 @@
       "branch": "clap-first-rescope",
       "dirty": 5,
       "state": "parked",
-      "stateDetail": "no activity for 5 days",
+      "stateDetail": "no activity for 31 days",
       "lastActiveAt": "2026-11-19T03:47:55.108Z",
       "sessions": [
         {
@@ -737,7 +737,7 @@
           "startedAt": "2026-06-10T20:59:35.777Z",
           "lastActiveAt": "2026-11-19T03:47:55.108Z",
           "state": "parked",
-          "stateDetail": "no activity for 5 days",
+          "stateDetail": "no activity for 31 days",
           "events": 424,
           "subagents": 0,
           "work": {
@@ -762,9 +762,9 @@
           "titleSource": "custom",
           "branch": "clap-first-rescope",
           "startedAt": "2026-06-11T09:55:58.904Z",
-          "lastActiveAt": "2026-11-15T03:27:21.375Z",
+          "lastActiveAt": "2026-11-18T03:28:14.779Z",
           "state": "parked",
-          "stateDetail": "no activity for 9 days",
+          "stateDetail": "no activity for 32 days",
           "events": 567,
           "subagents": 2,
           "work": {
@@ -784,9 +784,9 @@
           "titleSource": "prompt",
           "branch": "clap-first-rescope",
           "startedAt": "2026-06-11T00:29:30.967Z",
-          "lastActiveAt": "2026-11-15T03:27:21.375Z",
+          "lastActiveAt": "2026-11-18T03:28:14.779Z",
           "state": "parked",
-          "stateDetail": "no activity for 9 days",
+          "stateDetail": "no activity for 32 days",
           "events": 613,
           "subagents": 0,
           "work": {
@@ -812,9 +812,9 @@
           "titleSource": "custom",
           "branch": "clap-first-rescope",
           "startedAt": "2026-06-11T02:35:02.826Z",
-          "lastActiveAt": "2026-11-15T03:27:21.375Z",
+          "lastActiveAt": "2026-11-18T03:28:14.779Z",
           "state": "parked",
-          "stateDetail": "no activity for 9 days",
+          "stateDetail": "no activity for 32 days",
           "events": 335,
           "subagents": 2,
           "work": {
@@ -836,9 +836,9 @@
           "worktree": "running-mix-project-review-94ee01",
           "branch": "claude/running-mix-project-review-94ee01",
           "startedAt": "2026-09-27T19:12:25.213Z",
-          "lastActiveAt": "2026-11-15T03:27:21.375Z",
+          "lastActiveAt": "2026-11-18T03:28:14.779Z",
           "state": "parked",
-          "stateDetail": "no activity for 9 days",
+          "stateDetail": "no activity for 32 days",
           "events": 173,
           "subagents": 1,
           "work": {
@@ -895,8 +895,8 @@
       "branch": "main",
       "dirty": 60,
       "state": "parked",
-      "stateDetail": "no activity for 9 days",
-      "lastActiveAt": "2026-11-15T03:27:21.375Z",
+      "stateDetail": "no activity for 32 days",
+      "lastActiveAt": "2026-11-18T03:28:14.779Z",
       "sessions": [
         {
           "id": "1cc1132e-e42a-40d1-ac69-df6d1a30aadd",
@@ -905,9 +905,9 @@
           "worktree": "objective-boyd-c57558",
           "branch": "claude/objective-boyd-c57558",
           "startedAt": "2026-06-09T23:21:06.245Z",
-          "lastActiveAt": "2026-11-15T03:27:21.375Z",
+          "lastActiveAt": "2026-11-18T03:28:14.779Z",
           "state": "parked",
-          "stateDetail": "no activity for 9 days",
+          "stateDetail": "no activity for 32 days",
           "events": 17,
           "subagents": 0,
           "work": {
@@ -957,7 +957,7 @@
       "branch": "main",
       "dirty": 2,
       "state": "parked",
-      "stateDetail": "no activity for a day",
+      "stateDetail": "no activity for 28 days",
       "lastActiveAt": "2026-11-22T15:15:08.349Z",
       "sessions": [
         {
@@ -969,7 +969,7 @@
           "startedAt": "2026-11-22T15:15:07.621Z",
           "lastActiveAt": "2026-11-22T15:15:08.349Z",
           "state": "parked",
-          "stateDetail": "no activity for a day",
+          "stateDetail": "no activity for 28 days",
           "events": 25,
           "subagents": 0,
           "work": {
@@ -992,7 +992,7 @@
           "startedAt": "2026-11-22T15:15:05.953Z",
           "lastActiveAt": "2026-11-22T15:15:06.775Z",
           "state": "parked",
-          "stateDetail": "no activity for a day",
+          "stateDetail": "no activity for 28 days",
           "events": 25,
           "subagents": 0,
           "work": {
@@ -1015,7 +1015,7 @@
           "startedAt": "2026-11-22T15:15:04.427Z",
           "lastActiveAt": "2026-11-22T15:15:05.209Z",
           "state": "parked",
-          "stateDetail": "no activity for a day",
+          "stateDetail": "no activity for 28 days",
           "events": 25,
           "subagents": 0,
           "work": {
@@ -1038,99 +1038,7 @@
           "startedAt": "2026-11-22T15:15:02.677Z",
           "lastActiveAt": "2026-11-22T15:15:03.496Z",
           "state": "parked",
-          "stateDetail": "no activity for a day",
-          "events": 25,
-          "subagents": 0,
-          "work": {
-            "toolCalls": 0,
-            "edits": 0,
-            "filesTouched": 0,
-            "commands": 0,
-            "reads": 0,
-            "testRuns": 0,
-            "operateRuns": 0,
-            "activeMinutes": 0
-          }
-        },
-        {
-          "id": "6e27ba88-75f4-456c-8095-8c2e244e6ae6",
-          "title": "untitled session",
-          "titleSource": "prompt",
-          "worktree": "curator",
-          "branch": "HEAD",
-          "startedAt": "2026-11-15T15:20:44.019Z",
-          "lastActiveAt": "2026-11-15T15:20:44.558Z",
-          "state": "parked",
-          "stateDetail": "no activity for 8 days",
-          "events": 25,
-          "subagents": 0,
-          "work": {
-            "toolCalls": 0,
-            "edits": 0,
-            "filesTouched": 0,
-            "commands": 0,
-            "reads": 0,
-            "testRuns": 0,
-            "operateRuns": 0,
-            "activeMinutes": 0
-          }
-        },
-        {
-          "id": "fa3f42a7-7c0d-432a-bc84-30e46f9ff8fe",
-          "title": "untitled session",
-          "titleSource": "prompt",
-          "worktree": "curator",
-          "branch": "HEAD",
-          "startedAt": "2026-11-15T15:20:42.429Z",
-          "lastActiveAt": "2026-11-15T15:20:43.093Z",
-          "state": "parked",
-          "stateDetail": "no activity for 8 days",
-          "events": 25,
-          "subagents": 0,
-          "work": {
-            "toolCalls": 0,
-            "edits": 0,
-            "filesTouched": 0,
-            "commands": 0,
-            "reads": 0,
-            "testRuns": 0,
-            "operateRuns": 0,
-            "activeMinutes": 0
-          }
-        },
-        {
-          "id": "46fe49c2-4ff7-48cb-a43c-e486a3b5af1c",
-          "title": "untitled session",
-          "titleSource": "prompt",
-          "worktree": "curator",
-          "branch": "HEAD",
-          "startedAt": "2026-11-15T15:20:41.148Z",
-          "lastActiveAt": "2026-11-15T15:20:41.488Z",
-          "state": "parked",
-          "stateDetail": "no activity for 8 days",
-          "events": 25,
-          "subagents": 0,
-          "work": {
-            "toolCalls": 0,
-            "edits": 0,
-            "filesTouched": 0,
-            "commands": 0,
-            "reads": 0,
-            "testRuns": 0,
-            "operateRuns": 0,
-            "activeMinutes": 0
-          }
-        },
-        {
-          "id": "c3489fb6-a207-424b-95ad-c72d3b903417",
-          "title": "untitled session",
-          "titleSource": "prompt",
-          "worktree": "curator",
-          "branch": "HEAD",
-          "startedAt": "2026-11-15T15:20:39.162Z",
-          "lastActiveAt": "2026-11-15T15:20:39.622Z",
-          "state": "parked",
-          "stateDetail": "no activity for 8 days",
+          "stateDetail": "no activity for 28 days",
           "events": 25,
           "subagents": 0,
           "work": {
@@ -1150,9 +1058,9 @@
           "titleSource": "prompt",
           "branch": "site/projects-merge-and-dj-console",
           "startedAt": "2026-06-11T10:57:07.731Z",
-          "lastActiveAt": "2026-11-15T03:27:21.375Z",
+          "lastActiveAt": "2026-11-18T03:28:14.779Z",
           "state": "parked",
-          "stateDetail": "no activity for 9 days",
+          "stateDetail": "no activity for 32 days",
           "events": 964,
           "subagents": 5,
           "work": {
@@ -1172,9 +1080,9 @@
           "titleSource": "prompt",
           "branch": "site/landing-umph",
           "startedAt": "2026-06-12T05:27:51.309Z",
-          "lastActiveAt": "2026-11-15T03:27:21.375Z",
+          "lastActiveAt": "2026-11-18T03:28:14.779Z",
           "state": "parked",
-          "stateDetail": "no activity for 9 days",
+          "stateDetail": "no activity for 32 days",
           "events": 702,
           "subagents": 0,
           "work": {
@@ -1194,9 +1102,9 @@
           "titleSource": "prompt",
           "branch": "site/landing-umph",
           "startedAt": "2026-06-26T04:37:20.797Z",
-          "lastActiveAt": "2026-11-15T03:27:21.375Z",
+          "lastActiveAt": "2026-11-18T03:28:14.779Z",
           "state": "parked",
-          "stateDetail": "no activity for 9 days",
+          "stateDetail": "no activity for 32 days",
           "events": 701,
           "subagents": 2,
           "work": {
@@ -1216,9 +1124,9 @@
           "titleSource": "prompt",
           "branch": "site/landing-umph",
           "startedAt": "2026-06-12T08:35:34.476Z",
-          "lastActiveAt": "2026-11-15T03:27:21.375Z",
+          "lastActiveAt": "2026-11-18T03:28:14.779Z",
           "state": "parked",
-          "stateDetail": "no activity for 9 days",
+          "stateDetail": "no activity for 32 days",
           "events": 478,
           "subagents": 1,
           "work": {
@@ -1234,20 +1142,109 @@
               "report": 3
             }
           }
+        },
+        {
+          "id": "7f7beb04-3b07-443c-afc0-a4f95ff85dc5",
+          "title": "untitled session",
+          "titleSource": "prompt",
+          "branch": "main",
+          "startedAt": "2026-06-10T15:48:28.355Z",
+          "lastActiveAt": "2026-11-18T03:28:14.779Z",
+          "state": "parked",
+          "stateDetail": "no activity for 32 days",
+          "events": 357,
+          "subagents": 0,
+          "work": {
+            "toolCalls": 100,
+            "edits": 15,
+            "filesTouched": 8,
+            "commands": 21,
+            "reads": 9,
+            "testRuns": 3,
+            "operateRuns": 0,
+            "activeMinutes": 49
+          },
+          "prUrl": "https://github.com/geogoesbeepboop/me-2/pull/2",
+          "prNumber": 2
+        },
+        {
+          "id": "9573bf77-c9d4-4970-a0b0-a85a706d7635",
+          "title": "Website UI and documentation updates",
+          "titleSource": "custom",
+          "branch": "main",
+          "startedAt": "2026-07-09T23:35:02.313Z",
+          "lastActiveAt": "2026-11-18T03:28:14.779Z",
+          "state": "parked",
+          "stateDetail": "no activity for 32 days",
+          "events": 226,
+          "subagents": 0,
+          "work": {
+            "toolCalls": 63,
+            "edits": 7,
+            "filesTouched": 4,
+            "commands": 32,
+            "reads": 11,
+            "testRuns": 3,
+            "operateRuns": 2,
+            "activeMinutes": 8,
+            "operateUnits": {
+              "mirror pass": 2
+            }
+          },
+          "prUrl": "https://github.com/geogoesbeepboop/me-2/pull/10",
+          "prNumber": 10
+        },
+        {
+          "id": "a674992f-ed8a-403a-a4ee-d805826b8d3a",
+          "title": "untitled session",
+          "titleSource": "prompt",
+          "branch": "main",
+          "startedAt": "2026-07-06T16:22:41.644Z",
+          "lastActiveAt": "2026-11-18T03:28:14.779Z",
+          "state": "parked",
+          "stateDetail": "no activity for 32 days",
+          "events": 546,
+          "subagents": 6,
+          "work": {
+            "toolCalls": 164,
+            "edits": 57,
+            "filesTouched": 18,
+            "commands": 20,
+            "reads": 18,
+            "testRuns": 5,
+            "operateRuns": 0,
+            "activeMinutes": 65
+          },
+          "prUrl": "https://github.com/geogoesbeepboop/me-2/pull/5",
+          "prNumber": 5
+        },
+        {
+          "id": "d658fa18-b010-4bba-acca-6d1e49e6b6a8",
+          "title": "untitled session",
+          "titleSource": "prompt",
+          "branch": "site/landing-umph",
+          "startedAt": "2026-06-12T07:23:10.506Z",
+          "lastActiveAt": "2026-11-18T03:28:14.779Z",
+          "state": "parked",
+          "stateDetail": "no activity for 32 days",
+          "events": 1761,
+          "subagents": 3,
+          "work": {
+            "toolCalls": 520,
+            "edits": 214,
+            "filesTouched": 40,
+            "commands": 77,
+            "reads": 39,
+            "testRuns": 10,
+            "operateRuns": 9,
+            "activeMinutes": 187,
+            "operateUnits": {
+              "report": 9
+            }
+          }
         }
       ],
-      "commits": [
-        {
-          "hash": "8961d0e86a0c782161cd3a543e35359b309e6daa",
-          "shortHash": "8961d0e",
-          "subject": "library: mirror the stacks (2026-11-23 07:00)",
-          "at": "2026-11-23T07:00:09-08:00",
-          "files": 8,
-          "ins": 3182,
-          "del": 1636,
-          "refs": "origin/site/library-sync-20261123"
-        }
-      ]
+      "commits": []
     }
   ],
   "gateDigests": [
