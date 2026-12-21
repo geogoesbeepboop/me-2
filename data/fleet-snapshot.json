@@ -1,6 +1,6 @@
 {
   "mode": "recorded",
-  "generatedAt": "2026-12-20T22:27:55.208Z",
+  "generatedAt": "2026-12-21T14:45:03.381Z",
   "windowHours": 24,
   "agents": [
     {
@@ -31,258 +31,9 @@
       "branch": "main",
       "dirty": 0,
       "state": "parked",
-      "stateDetail": "no activity for 26 days",
-      "lastActiveAt": "2026-11-24T02:19:45.560Z",
+      "stateDetail": "no activity for 7 days",
+      "lastActiveAt": "2026-12-13T22:56:24.497Z",
       "sessions": [
-        {
-          "id": "2a506ec7-baa5-4b79-8812-db11c0a188c8",
-          "title": "Plugin ecosystem research and visualization",
-          "titleSource": "custom",
-          "worktree": "new-session-0f1fd8",
-          "branch": "claude/plugin-ecosystem-research-1e6b19",
-          "startedAt": "2026-09-15T04:30:02.648Z",
-          "lastActiveAt": "2026-11-24T02:19:45.560Z",
-          "state": "parked",
-          "stateDetail": "no activity for 26 days",
-          "events": 451,
-          "subagents": 6,
-          "work": {
-            "toolCalls": 52,
-            "edits": 6,
-            "filesTouched": 6,
-            "commands": 25,
-            "reads": 0,
-            "testRuns": 1,
-            "operateRuns": 0,
-            "activeMinutes": 77
-          },
-          "prUrl": "https://github.com/geogoesbeepboop/Crown/pull/58",
-          "prNumber": 58
-        },
-        {
-          "id": "96a140c5-864e-4717-a636-767d6cad8103",
-          "title": "Financial app feature roadmap",
-          "titleSource": "custom",
-          "worktree": "new-session-0f1fd8",
-          "branch": "claude/financial-app-roadmap-2e6244",
-          "startedAt": "2026-08-04T04:36:38.841Z",
-          "lastActiveAt": "2026-11-23T15:12:35.105Z",
-          "state": "parked",
-          "stateDetail": "no activity for 27 days",
-          "events": 149,
-          "subagents": 2,
-          "work": {
-            "toolCalls": 45,
-            "edits": 33,
-            "filesTouched": 2,
-            "commands": 1,
-            "reads": 1,
-            "testRuns": 0,
-            "operateRuns": 0,
-            "activeMinutes": 30
-          }
-        },
-        {
-          "id": "c6813fcc-83a7-4da3-bca4-3d8eaad9031e",
-          "title": "Plugin visualization setup instructions",
-          "titleSource": "custom",
-          "branch": "main",
-          "startedAt": "2026-09-09T06:37:15.042Z",
-          "lastActiveAt": "2026-11-23T15:12:34.637Z",
-          "state": "parked",
-          "stateDetail": "no activity for 27 days",
-          "events": 312,
-          "subagents": 6,
-          "work": {
-            "toolCalls": 39,
-            "edits": 1,
-            "filesTouched": 1,
-            "commands": 17,
-            "reads": 0,
-            "testRuns": 0,
-            "operateRuns": 0,
-            "activeMinutes": 40
-          }
-        },
-        {
-          "id": "572964f7-3f46-4152-8e83-1ea3f2b9e2ca",
-          "title": "Plugin integration with Claude",
-          "titleSource": "custom",
-          "agentName": "Plugin integration with Claude",
-          "worktree": "serene-visvesvaraya-a2b6e8",
-          "branch": "claude/plugin-integration-1e481f",
-          "startedAt": "2026-09-25T06:50:49.963Z",
-          "lastActiveAt": "2026-11-19T19:25:43.278Z",
-          "state": "parked",
-          "stateDetail": "no activity for 31 days",
-          "events": 1565,
-          "subagents": 3,
-          "work": {
-            "toolCalls": 189,
-            "edits": 5,
-            "filesTouched": 4,
-            "commands": 163,
-            "reads": 1,
-            "testRuns": 63,
-            "operateRuns": 0,
-            "activeMinutes": 70
-          },
-          "prUrl": "https://github.com/geogoesbeepboop/Crown/pull/60",
-          "prNumber": 60
-        },
-        {
-          "id": "d31f7ac9-0421-406e-b7e2-f678b7a7ead6",
-          "title": "Chat intent extraction at production scale",
-          "titleSource": "custom",
-          "worktree": "financial-advisor-insights-bc4b18",
-          "branch": "claude/chat-intent-extraction-scale-70b08e",
-          "startedAt": "2026-07-29T22:30:32.121Z",
-          "lastActiveAt": "2026-11-19T19:17:55.701Z",
-          "state": "parked",
-          "stateDetail": "no activity for 31 days",
-          "events": 1369,
-          "subagents": 5,
-          "work": {
-            "toolCalls": 290,
-            "edits": 44,
-            "filesTouched": 16,
-            "commands": 206,
-            "reads": 1,
-            "testRuns": 4,
-            "operateRuns": 55,
-            "activeMinutes": 509,
-            "operateUnits": {
-              "device run": 53,
-              "on-device eval sitting": 2
-            }
-          }
-        },
-        {
-          "id": "29c3bd76-1c0f-41b2-ad61-57d8cbda626e",
-          "title": "Bank plugin POC plan",
-          "titleSource": "custom",
-          "worktree": "new-session-0f1fd8",
-          "branch": "claude/bank-plugin-poc-plan-9dcc66",
-          "startedAt": "2026-09-02T04:16:38.443Z",
-          "lastActiveAt": "2026-11-19T19:17:32.154Z",
-          "state": "parked",
-          "stateDetail": "no activity for 31 days",
-          "events": 1134,
-          "subagents": 11,
-          "work": {
-            "toolCalls": 160,
-            "edits": 3,
-            "filesTouched": 3,
-            "commands": 98,
-            "reads": 1,
-            "testRuns": 24,
-            "operateRuns": 0,
-            "activeMinutes": 235
-          }
-        },
-        {
-          "id": "fbea2a21-8ffa-4365-981c-8b7723fc1c59",
-          "title": "Plugin extension v2 marketing space",
-          "titleSource": "custom",
-          "agentName": "Plugin extension v2 marketing space",
-          "worktree": "plugin-extension-v2-marketing-cc1ea4",
-          "branch": "claude/plugin-extension-v2-marketing-cc1ea4",
-          "startedAt": "2026-10-08T21:16:20.593Z",
-          "lastActiveAt": "2026-11-19T13:37:36.608Z",
-          "state": "parked",
-          "stateDetail": "no activity for 31 days",
-          "events": 2295,
-          "subagents": 5,
-          "work": {
-            "toolCalls": 329,
-            "edits": 22,
-            "filesTouched": 19,
-            "commands": 227,
-            "reads": 4,
-            "testRuns": 64,
-            "operateRuns": 0,
-            "activeMinutes": 123
-          },
-          "prUrl": "https://github.com/geogoesbeepboop/Crown/pull/62",
-          "prNumber": 62
-        },
-        {
-          "id": "6791cfd5-62b5-4d8c-9e6d-7ba59f27164a",
-          "title": "Product tool widget links",
-          "titleSource": "custom",
-          "worktree": "new-session-0f1fd8",
-          "branch": "claude/product-tool-widget-links-e34bbc",
-          "startedAt": "2026-09-04T07:06:51.329Z",
-          "lastActiveAt": "2026-11-19T13:37:36.366Z",
-          "state": "parked",
-          "stateDetail": "no activity for 31 days",
-          "events": 1582,
-          "subagents": 5,
-          "work": {
-            "toolCalls": 236,
-            "edits": 6,
-            "filesTouched": 5,
-            "commands": 193,
-            "reads": 1,
-            "testRuns": 55,
-            "operateRuns": 0,
-            "activeMinutes": 210
-          },
-          "prUrl": "https://github.com/geogoesbeepboop/Crown/pull/56",
-          "prNumber": 56
-        },
-        {
-          "id": "4adbaab3-b4a8-400d-ba59-b504c7e0dc44",
-          "title": "Ship anchor descriptions + commit research phase",
-          "titleSource": "custom",
-          "worktree": "infallible-hermann-c3dad9",
-          "branch": "claude/infallible-hermann-c3dad9",
-          "startedAt": "2026-07-31T00:56:41.900Z",
-          "lastActiveAt": "2026-11-19T03:47:58.112Z",
-          "state": "parked",
-          "stateDetail": "no activity for 31 days",
-          "events": 619,
-          "subagents": 0,
-          "work": {
-            "toolCalls": 175,
-            "edits": 37,
-            "filesTouched": 15,
-            "commands": 104,
-            "reads": 13,
-            "testRuns": 10,
-            "operateRuns": 8,
-            "activeMinutes": 89,
-            "operateUnits": {
-              "device run": 7,
-              "on-device eval sitting": 1
-            }
-          },
-          "prUrl": "https://github.com/geogoesbeepboop/Crown/pull/53",
-          "prNumber": 53
-        },
-        {
-          "id": "d7f7a744-8ac8-4dc2-96b3-9152695705bf",
-          "title": "Fix tool-latch text heuristic misfiring on refusals",
-          "titleSource": "custom",
-          "worktree": "accordion-persona-profiles-ea9253",
-          "branch": "claude/compassionate-hypatia-fb0f53",
-          "startedAt": "2026-07-29T23:47:15.312Z",
-          "lastActiveAt": "2026-11-19T03:47:56.954Z",
-          "state": "parked",
-          "stateDetail": "no activity for 31 days",
-          "events": 399,
-          "subagents": 0,
-          "work": {
-            "toolCalls": 104,
-            "edits": 21,
-            "filesTouched": 8,
-            "commands": 75,
-            "reads": 4,
-            "testRuns": 5,
-            "operateRuns": 0,
-            "activeMinutes": 44
-          }
-        },
         {
           "id": "2d83cfb0-cbf6-41bc-8f99-bf658abf3b79",
           "title": "Insights AI feature rebuild guide",
@@ -290,9 +41,9 @@
           "worktree": "accordion-persona-profiles-ea9253",
           "branch": "claude/insights-ai-rebuild-guide-07bfc9",
           "startedAt": "2026-07-22T21:22:24.635Z",
-          "lastActiveAt": "2026-11-19T03:47:51.807Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
           "state": "parked",
-          "stateDetail": "no activity for 31 days",
+          "stateDetail": "no activity for 7 days",
           "events": 249,
           "subagents": 0,
           "work": {
@@ -309,6 +60,79 @@
           "prNumber": 50
         },
         {
+          "id": "d7f7a744-8ac8-4dc2-96b3-9152695705bf",
+          "title": "Fix tool-latch text heuristic misfiring on refusals",
+          "titleSource": "custom",
+          "worktree": "accordion-persona-profiles-ea9253",
+          "branch": "claude/compassionate-hypatia-fb0f53",
+          "startedAt": "2026-07-29T23:47:15.312Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 399,
+          "subagents": 0,
+          "work": {
+            "toolCalls": 104,
+            "edits": 21,
+            "filesTouched": 8,
+            "commands": 75,
+            "reads": 4,
+            "testRuns": 5,
+            "operateRuns": 0,
+            "activeMinutes": 44
+          }
+        },
+        {
+          "id": "effa8874-e7ed-4195-b58b-00ee852a4719",
+          "title": "Fix limit-less card utilization bug + fixture gaps",
+          "titleSource": "custom",
+          "worktree": "eloquent-perlman-23db42",
+          "branch": "claude/eloquent-perlman-23db42",
+          "startedAt": "2026-07-21T07:09:12.313Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 275,
+          "subagents": 1,
+          "work": {
+            "toolCalls": 74,
+            "edits": 24,
+            "filesTouched": 11,
+            "commands": 43,
+            "reads": 5,
+            "testRuns": 3,
+            "operateRuns": 0,
+            "activeMinutes": 22
+          },
+          "prUrl": "https://github.com/geogoesbeepboop/Crown/pull/38",
+          "prNumber": 38
+        },
+        {
+          "id": "4becc8ac-7ed5-43b3-b698-1e4c66459f54",
+          "title": "Financial plugin use cases and personas",
+          "titleSource": "custom",
+          "worktree": "financial-advisor-insights-bc4b18",
+          "branch": "claude/financial-plugin-usecases-b5a8ea",
+          "startedAt": "2026-09-03T17:53:41.144Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 844,
+          "subagents": 11,
+          "work": {
+            "toolCalls": 126,
+            "edits": 14,
+            "filesTouched": 11,
+            "commands": 74,
+            "reads": 2,
+            "testRuns": 12,
+            "operateRuns": 0,
+            "activeMinutes": 197
+          },
+          "prUrl": "https://github.com/geogoesbeepboop/Crown/pull/55",
+          "prNumber": 55
+        },
+        {
           "id": "78faf111-7f07-4da8-b646-8bb65fb692e9",
           "title": "Meta Muse research and artifact",
           "titleSource": "custom",
@@ -316,9 +140,9 @@
           "worktree": "financial-advisor-insights-bc4b18",
           "branch": "claude/meta-muse-research-artifact-676d2b",
           "startedAt": "2026-09-24T16:14:47.134Z",
-          "lastActiveAt": "2026-11-19T03:47:51.186Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
           "state": "parked",
-          "stateDetail": "no activity for 31 days",
+          "stateDetail": "no activity for 7 days",
           "events": 966,
           "subagents": 7,
           "work": {
@@ -333,6 +157,181 @@
           },
           "prUrl": "https://github.com/geogoesbeepboop/Crown/pull/59",
           "prNumber": 59
+        },
+        {
+          "id": "82be8384-3fcc-46f6-b3b4-433476a61c6c",
+          "title": "Financial advisor insights redundancy",
+          "titleSource": "custom",
+          "worktree": "financial-advisor-insights-bc4b18",
+          "branch": "claude/financial-advisor-insights-4853f3",
+          "startedAt": "2026-07-22T05:22:32.157Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 949,
+          "subagents": 5,
+          "work": {
+            "toolCalls": 253,
+            "edits": 93,
+            "filesTouched": 19,
+            "commands": 85,
+            "reads": 38,
+            "testRuns": 9,
+            "operateRuns": 0,
+            "activeMinutes": 144
+          },
+          "prUrl": "https://github.com/geogoesbeepboop/Crown/pull/48",
+          "prNumber": 48
+        },
+        {
+          "id": "dc898a3e-99bc-44d8-8668-18f2a3f63a95",
+          "title": "Insight visibility rules",
+          "titleSource": "custom",
+          "worktree": "insight-visibility-rules-fc8403",
+          "branch": "claude/insight-visibility-rules-fc8403",
+          "startedAt": "2026-07-22T04:03:26.115Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 94,
+          "subagents": 0,
+          "work": {
+            "toolCalls": 18,
+            "edits": 0,
+            "filesTouched": 0,
+            "commands": 14,
+            "reads": 4,
+            "testRuns": 0,
+            "operateRuns": 0,
+            "activeMinutes": 18
+          }
+        },
+        {
+          "id": "54ebf178-29bc-45a2-9488-5ad5b4192d1f",
+          "title": "Insights architecture documentation cleanup",
+          "titleSource": "custom",
+          "worktree": "insights-implementation-experiments-dabd15",
+          "branch": "claude/insights-architecture-cleanup-a3ddff",
+          "startedAt": "2026-07-22T04:02:53.684Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 230,
+          "subagents": 0,
+          "work": {
+            "toolCalls": 47,
+            "edits": 10,
+            "filesTouched": 4,
+            "commands": 17,
+            "reads": 8,
+            "testRuns": 0,
+            "operateRuns": 0,
+            "activeMinutes": 61
+          },
+          "prUrl": "https://github.com/geogoesbeepboop/Crown/pull/47",
+          "prNumber": 47
+        },
+        {
+          "id": "c5584f59-1aff-46f9-946d-9c3c72c7468a",
+          "title": "Fix narration \"you're already doing it\" fabrication",
+          "titleSource": "custom",
+          "worktree": "model-limits-eval-analysis-0664c2",
+          "branch": "claude/hopeful-rubin-a23a6c",
+          "startedAt": "2026-07-22T03:32:35.228Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 452,
+          "subagents": 0,
+          "work": {
+            "toolCalls": 93,
+            "edits": 22,
+            "filesTouched": 10,
+            "commands": 56,
+            "reads": 10,
+            "testRuns": 6,
+            "operateRuns": 2,
+            "activeMinutes": 62,
+            "operateUnits": {
+              "device run": 2
+            }
+          },
+          "prUrl": "https://github.com/geogoesbeepboop/Crown/pull/46",
+          "prNumber": 46
+        },
+        {
+          "id": "6791cfd5-62b5-4d8c-9e6d-7ba59f27164a",
+          "title": "Product tool widget links",
+          "titleSource": "custom",
+          "worktree": "new-session-0f1fd8",
+          "branch": "claude/product-tool-widget-links-e34bbc",
+          "startedAt": "2026-09-04T07:06:51.329Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 1582,
+          "subagents": 5,
+          "work": {
+            "toolCalls": 236,
+            "edits": 6,
+            "filesTouched": 5,
+            "commands": 193,
+            "reads": 1,
+            "testRuns": 55,
+            "operateRuns": 0,
+            "activeMinutes": 210
+          },
+          "prUrl": "https://github.com/geogoesbeepboop/Crown/pull/56",
+          "prNumber": 56
+        },
+        {
+          "id": "a924a01b-72f2-4a14-8d00-2f52cfee4644",
+          "title": "New session",
+          "titleSource": "custom",
+          "worktree": "new-session-0f1fd8",
+          "branch": "claude/new-session-0f1fd8",
+          "startedAt": "2026-07-30T02:26:53.334Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 22,
+          "subagents": 0,
+          "work": {
+            "toolCalls": 1,
+            "edits": 0,
+            "filesTouched": 0,
+            "commands": 1,
+            "reads": 0,
+            "testRuns": 0,
+            "operateRuns": 0,
+            "activeMinutes": 2
+          }
+        },
+        {
+          "id": "fbea2a21-8ffa-4365-981c-8b7723fc1c59",
+          "title": "Plugin extension v2 marketing space",
+          "titleSource": "custom",
+          "agentName": "Plugin extension v2 marketing space",
+          "worktree": "plugin-extension-v2-marketing-cc1ea4",
+          "branch": "claude/plugin-extension-v2-marketing-cc1ea4",
+          "startedAt": "2026-10-08T21:16:20.593Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 2295,
+          "subagents": 5,
+          "work": {
+            "toolCalls": 329,
+            "edits": 22,
+            "filesTouched": 19,
+            "commands": 227,
+            "reads": 4,
+            "testRuns": 64,
+            "operateRuns": 0,
+            "activeMinutes": 123
+          },
+          "prUrl": "https://github.com/geogoesbeepboop/Crown/pull/62",
+          "prNumber": 62
         }
       ],
       "commits": [],
@@ -379,94 +378,18 @@
       "branch": "main",
       "dirty": 2,
       "state": "parked",
-      "stateDetail": "no activity for 31 days",
-      "lastActiveAt": "2026-11-19T19:47:03.530Z",
+      "stateDetail": "no activity for 7 days",
+      "lastActiveAt": "2026-12-13T22:56:24.497Z",
       "sessions": [
-        {
-          "id": "5f9309bf-288f-4075-8297-9cffda8f9631",
-          "title": "untitled session",
-          "titleSource": "prompt",
-          "branch": "main",
-          "startedAt": "2026-07-08T01:52:11.909Z",
-          "lastActiveAt": "2026-11-19T19:47:03.530Z",
-          "state": "parked",
-          "stateDetail": "no activity for 31 days",
-          "events": 139,
-          "subagents": 0,
-          "work": {
-            "toolCalls": 35,
-            "edits": 2,
-            "filesTouched": 2,
-            "commands": 28,
-            "reads": 1,
-            "testRuns": 4,
-            "operateRuns": 5,
-            "activeMinutes": 10,
-            "operateUnits": {
-              "seller run": 5
-            }
-          },
-          "prUrl": "https://github.com/geogoesbeepboop/jim-agent/pull/11",
-          "prNumber": 11
-        },
-        {
-          "id": "5d003495-5c52-48cd-91b5-fb6694de6182",
-          "title": "untitled session",
-          "titleSource": "prompt",
-          "branch": "main",
-          "startedAt": "2026-06-28T02:49:56.024Z",
-          "lastActiveAt": "2026-11-19T19:42:57.842Z",
-          "state": "parked",
-          "stateDetail": "no activity for 31 days",
-          "events": 265,
-          "subagents": 0,
-          "work": {
-            "toolCalls": 37,
-            "edits": 0,
-            "filesTouched": 0,
-            "commands": 6,
-            "reads": 30,
-            "testRuns": 0,
-            "operateRuns": 0,
-            "activeMinutes": 191
-          }
-        },
-        {
-          "id": "57553c5d-602a-439f-bb84-c87467760d72",
-          "title": "Jim agent UI and eval suite revamp",
-          "titleSource": "custom",
-          "worktree": "magical-northcutt-aa329a",
-          "branch": "claude/jim-agent-ui-evals-4c61c0",
-          "startedAt": "2026-07-25T17:21:54.893Z",
-          "lastActiveAt": "2026-11-19T19:36:56.029Z",
-          "state": "parked",
-          "stateDetail": "no activity for 31 days",
-          "events": 1938,
-          "subagents": 8,
-          "work": {
-            "toolCalls": 526,
-            "edits": 155,
-            "filesTouched": 83,
-            "commands": 254,
-            "reads": 19,
-            "testRuns": 120,
-            "operateRuns": 3,
-            "activeMinutes": 172,
-            "operateUnits": {
-              "monitor run": 1,
-              "seller run": 2
-            }
-          }
-        },
         {
           "id": "96a529b1-eb2f-448e-a9b6-bcb2cc84cdcf",
           "title": "untitled session",
           "titleSource": "prompt",
           "branch": "main",
           "startedAt": "2026-07-06T17:30:10.008Z",
-          "lastActiveAt": "2026-11-19T19:25:42.055Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
           "state": "parked",
-          "stateDetail": "no activity for 31 days",
+          "stateDetail": "no activity for 7 days",
           "events": 31,
           "subagents": 0,
           "work": {
@@ -481,137 +404,14 @@
           }
         },
         {
-          "id": "f736e3c8-436b-4c01-88fe-2f4e5a3fd9e0",
-          "title": "untitled session",
-          "titleSource": "prompt",
-          "worktree": "magical-northcutt-aa329a",
-          "branch": "claude/magical-northcutt-aa329a",
-          "startedAt": "2026-07-03T21:27:59.620Z",
-          "lastActiveAt": "2026-11-19T19:17:56.059Z",
-          "state": "parked",
-          "stateDetail": "no activity for 31 days",
-          "events": 551,
-          "subagents": 0,
-          "work": {
-            "toolCalls": 166,
-            "edits": 27,
-            "filesTouched": 9,
-            "commands": 106,
-            "reads": 25,
-            "testRuns": 11,
-            "operateRuns": 2,
-            "activeMinutes": 46,
-            "operateUnits": {
-              "memo": 1,
-              "seller run": 1
-            }
-          },
-          "prUrl": "https://github.com/geogoesbeepboop/jim-agent/pull/8",
-          "prNumber": 8
-        },
-        {
-          "id": "838ade23-12d0-418d-898e-b6a7f033c081",
-          "title": "untitled session",
-          "titleSource": "prompt",
-          "worktree": "quirky-bhabha-8e1bbb",
-          "branch": "claude/quirky-bhabha-8e1bbb",
-          "startedAt": "2026-07-02T18:03:35.544Z",
-          "lastActiveAt": "2026-11-19T03:47:55.765Z",
-          "state": "parked",
-          "stateDetail": "no activity for 31 days",
-          "events": 500,
-          "subagents": 0,
-          "work": {
-            "toolCalls": 125,
-            "edits": 19,
-            "filesTouched": 14,
-            "commands": 82,
-            "reads": 17,
-            "testRuns": 13,
-            "operateRuns": 1,
-            "activeMinutes": 119,
-            "operateUnits": {
-              "market op": 1
-            }
-          },
-          "prUrl": "https://github.com/geogoesbeepboop/jim-agent/pull/4",
-          "prNumber": 4
-        },
-        {
-          "id": "ad7c3b83-83a9-4748-81eb-539012fafb75",
-          "title": "untitled session",
-          "titleSource": "prompt",
-          "branch": "main",
-          "startedAt": "2026-07-08T07:29:06.891Z",
-          "lastActiveAt": "2026-11-18T03:28:14.779Z",
-          "state": "parked",
-          "stateDetail": "no activity for 32 days",
-          "events": 108,
-          "subagents": 0,
-          "work": {
-            "toolCalls": 24,
-            "edits": 9,
-            "filesTouched": 4,
-            "commands": 9,
-            "reads": 5,
-            "testRuns": 2,
-            "operateRuns": 0,
-            "activeMinutes": 23
-          }
-        },
-        {
-          "id": "b1213888-2238-4217-bd2e-43fd47bfbaa1",
-          "title": "untitled session",
-          "titleSource": "prompt",
-          "branch": "main",
-          "startedAt": "2026-07-08T04:49:25.834Z",
-          "lastActiveAt": "2026-11-18T03:28:14.779Z",
-          "state": "parked",
-          "stateDetail": "no activity for 32 days",
-          "events": 236,
-          "subagents": 2,
-          "work": {
-            "toolCalls": 59,
-            "edits": 30,
-            "filesTouched": 9,
-            "commands": 13,
-            "reads": 13,
-            "testRuns": 5,
-            "operateRuns": 0,
-            "activeMinutes": 39
-          }
-        },
-        {
-          "id": "d55cdca7-6af1-4e8e-92b6-661a0dc3cef9",
-          "title": "untitled session",
-          "titleSource": "prompt",
-          "branch": "feat/data-sources",
-          "startedAt": "2026-06-29T02:29:45.292Z",
-          "lastActiveAt": "2026-11-18T03:28:14.779Z",
-          "state": "parked",
-          "stateDetail": "no activity for 32 days",
-          "events": 70,
-          "subagents": 1,
-          "work": {
-            "toolCalls": 14,
-            "edits": 2,
-            "filesTouched": 2,
-            "commands": 2,
-            "reads": 6,
-            "testRuns": 0,
-            "operateRuns": 0,
-            "activeMinutes": 26
-          }
-        },
-        {
           "id": "e57ba757-940f-40ac-ba10-9bdc9d2065d9",
           "title": "untitled session",
           "titleSource": "prompt",
           "branch": "main",
           "startedAt": "2026-06-28T21:04:10.019Z",
-          "lastActiveAt": "2026-11-18T03:28:14.779Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
           "state": "parked",
-          "stateDetail": "no activity for 32 days",
+          "stateDetail": "no activity for 7 days",
           "events": 1130,
           "subagents": 4,
           "work": {
@@ -638,9 +438,9 @@
           "worktree": "gallant-heyrovsky-e3a209",
           "branch": "claude/gallant-heyrovsky-e3a209",
           "startedAt": "2026-07-04T16:05:00.016Z",
-          "lastActiveAt": "2026-11-18T03:28:14.779Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
           "state": "parked",
-          "stateDetail": "no activity for 32 days",
+          "stateDetail": "no activity for 7 days",
           "events": 445,
           "subagents": 1,
           "work": {
@@ -661,9 +461,9 @@
           "worktree": "magical-northcutt-aa329a",
           "branch": "claude/brave-shaw-b41ba8",
           "startedAt": "2026-07-14T17:14:17.616Z",
-          "lastActiveAt": "2026-11-18T03:28:14.779Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
           "state": "parked",
-          "stateDetail": "no activity for 32 days",
+          "stateDetail": "no activity for 7 days",
           "events": 507,
           "subagents": 3,
           "work": {
@@ -681,6 +481,205 @@
           },
           "prUrl": "https://github.com/geogoesbeepboop/jim-agent/pull/14",
           "prNumber": 14
+        },
+        {
+          "id": "5d003495-5c52-48cd-91b5-fb6694de6182",
+          "title": "untitled session",
+          "titleSource": "prompt",
+          "branch": "main",
+          "startedAt": "2026-06-28T02:49:56.024Z",
+          "lastActiveAt": "2026-12-13T22:56:24.424Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 265,
+          "subagents": 0,
+          "work": {
+            "toolCalls": 37,
+            "edits": 0,
+            "filesTouched": 0,
+            "commands": 6,
+            "reads": 30,
+            "testRuns": 0,
+            "operateRuns": 0,
+            "activeMinutes": 191
+          }
+        },
+        {
+          "id": "5f9309bf-288f-4075-8297-9cffda8f9631",
+          "title": "untitled session",
+          "titleSource": "prompt",
+          "branch": "main",
+          "startedAt": "2026-07-08T01:52:11.909Z",
+          "lastActiveAt": "2026-12-13T22:56:24.424Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 139,
+          "subagents": 0,
+          "work": {
+            "toolCalls": 35,
+            "edits": 2,
+            "filesTouched": 2,
+            "commands": 28,
+            "reads": 1,
+            "testRuns": 4,
+            "operateRuns": 5,
+            "activeMinutes": 10,
+            "operateUnits": {
+              "seller run": 5
+            }
+          },
+          "prUrl": "https://github.com/geogoesbeepboop/jim-agent/pull/11",
+          "prNumber": 11
+        },
+        {
+          "id": "ad7c3b83-83a9-4748-81eb-539012fafb75",
+          "title": "untitled session",
+          "titleSource": "prompt",
+          "branch": "main",
+          "startedAt": "2026-07-08T07:29:06.891Z",
+          "lastActiveAt": "2026-12-13T22:56:24.424Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 108,
+          "subagents": 0,
+          "work": {
+            "toolCalls": 24,
+            "edits": 9,
+            "filesTouched": 4,
+            "commands": 9,
+            "reads": 5,
+            "testRuns": 2,
+            "operateRuns": 0,
+            "activeMinutes": 23
+          }
+        },
+        {
+          "id": "b1213888-2238-4217-bd2e-43fd47bfbaa1",
+          "title": "untitled session",
+          "titleSource": "prompt",
+          "branch": "main",
+          "startedAt": "2026-07-08T04:49:25.834Z",
+          "lastActiveAt": "2026-12-13T22:56:24.424Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 236,
+          "subagents": 2,
+          "work": {
+            "toolCalls": 59,
+            "edits": 30,
+            "filesTouched": 9,
+            "commands": 13,
+            "reads": 13,
+            "testRuns": 5,
+            "operateRuns": 0,
+            "activeMinutes": 39
+          }
+        },
+        {
+          "id": "d55cdca7-6af1-4e8e-92b6-661a0dc3cef9",
+          "title": "untitled session",
+          "titleSource": "prompt",
+          "branch": "feat/data-sources",
+          "startedAt": "2026-06-29T02:29:45.292Z",
+          "lastActiveAt": "2026-12-13T22:56:24.424Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 70,
+          "subagents": 1,
+          "work": {
+            "toolCalls": 14,
+            "edits": 2,
+            "filesTouched": 2,
+            "commands": 2,
+            "reads": 6,
+            "testRuns": 0,
+            "operateRuns": 0,
+            "activeMinutes": 26
+          }
+        },
+        {
+          "id": "57553c5d-602a-439f-bb84-c87467760d72",
+          "title": "Jim agent UI and eval suite revamp",
+          "titleSource": "custom",
+          "worktree": "magical-northcutt-aa329a",
+          "branch": "claude/jim-agent-ui-evals-4c61c0",
+          "startedAt": "2026-07-25T17:21:54.893Z",
+          "lastActiveAt": "2026-12-13T22:56:24.424Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 1938,
+          "subagents": 8,
+          "work": {
+            "toolCalls": 526,
+            "edits": 155,
+            "filesTouched": 83,
+            "commands": 254,
+            "reads": 19,
+            "testRuns": 120,
+            "operateRuns": 3,
+            "activeMinutes": 172,
+            "operateUnits": {
+              "monitor run": 1,
+              "seller run": 2
+            }
+          }
+        },
+        {
+          "id": "f736e3c8-436b-4c01-88fe-2f4e5a3fd9e0",
+          "title": "untitled session",
+          "titleSource": "prompt",
+          "worktree": "magical-northcutt-aa329a",
+          "branch": "claude/magical-northcutt-aa329a",
+          "startedAt": "2026-07-03T21:27:59.620Z",
+          "lastActiveAt": "2026-12-13T22:56:24.424Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 551,
+          "subagents": 0,
+          "work": {
+            "toolCalls": 166,
+            "edits": 27,
+            "filesTouched": 9,
+            "commands": 106,
+            "reads": 25,
+            "testRuns": 11,
+            "operateRuns": 2,
+            "activeMinutes": 46,
+            "operateUnits": {
+              "memo": 1,
+              "seller run": 1
+            }
+          },
+          "prUrl": "https://github.com/geogoesbeepboop/jim-agent/pull/8",
+          "prNumber": 8
+        },
+        {
+          "id": "838ade23-12d0-418d-898e-b6a7f033c081",
+          "title": "untitled session",
+          "titleSource": "prompt",
+          "worktree": "quirky-bhabha-8e1bbb",
+          "branch": "claude/quirky-bhabha-8e1bbb",
+          "startedAt": "2026-07-02T18:03:35.544Z",
+          "lastActiveAt": "2026-12-13T22:56:24.424Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 500,
+          "subagents": 0,
+          "work": {
+            "toolCalls": 125,
+            "edits": 19,
+            "filesTouched": 14,
+            "commands": 82,
+            "reads": 17,
+            "testRuns": 13,
+            "operateRuns": 1,
+            "activeMinutes": 119,
+            "operateUnits": {
+              "market op": 1
+            }
+          },
+          "prUrl": "https://github.com/geogoesbeepboop/jim-agent/pull/4",
+          "prNumber": 4
         }
       ],
       "commits": [],
@@ -726,8 +725,8 @@
       "branch": "clap-first-rescope",
       "dirty": 5,
       "state": "parked",
-      "stateDetail": "no activity for 31 days",
-      "lastActiveAt": "2026-11-19T03:47:55.108Z",
+      "stateDetail": "no activity for 7 days",
+      "lastActiveAt": "2026-12-13T22:56:24.497Z",
       "sessions": [
         {
           "id": "1e0dc97f-cb9b-410f-9798-50a9a61a070d",
@@ -735,9 +734,9 @@
           "titleSource": "prompt",
           "branch": "clap-first-rescope",
           "startedAt": "2026-06-10T20:59:35.777Z",
-          "lastActiveAt": "2026-11-19T03:47:55.108Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
           "state": "parked",
-          "stateDetail": "no activity for 31 days",
+          "stateDetail": "no activity for 7 days",
           "events": 424,
           "subagents": 0,
           "work": {
@@ -762,9 +761,9 @@
           "titleSource": "custom",
           "branch": "clap-first-rescope",
           "startedAt": "2026-06-11T09:55:58.904Z",
-          "lastActiveAt": "2026-11-18T03:28:14.779Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
           "state": "parked",
-          "stateDetail": "no activity for 32 days",
+          "stateDetail": "no activity for 7 days",
           "events": 567,
           "subagents": 2,
           "work": {
@@ -779,14 +778,36 @@
           }
         },
         {
+          "id": "d0253cad-be6d-450b-8fad-00c40066f491",
+          "title": "DJ agent downbeat and form detection",
+          "titleSource": "custom",
+          "branch": "clap-first-rescope",
+          "startedAt": "2026-06-11T02:35:02.826Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 335,
+          "subagents": 2,
+          "work": {
+            "toolCalls": 94,
+            "edits": 58,
+            "filesTouched": 18,
+            "commands": 13,
+            "reads": 21,
+            "testRuns": 5,
+            "operateRuns": 0,
+            "activeMinutes": 24
+          }
+        },
+        {
           "id": "263a80a5-c45d-4528-a729-0f6c35a87213",
           "title": "untitled session",
           "titleSource": "prompt",
           "branch": "clap-first-rescope",
           "startedAt": "2026-06-11T00:29:30.967Z",
-          "lastActiveAt": "2026-11-18T03:28:14.779Z",
+          "lastActiveAt": "2026-12-13T22:56:24.424Z",
           "state": "parked",
-          "stateDetail": "no activity for 32 days",
+          "stateDetail": "no activity for 7 days",
           "events": 613,
           "subagents": 0,
           "work": {
@@ -807,28 +828,6 @@
           "prNumber": 1
         },
         {
-          "id": "d0253cad-be6d-450b-8fad-00c40066f491",
-          "title": "DJ agent downbeat and form detection",
-          "titleSource": "custom",
-          "branch": "clap-first-rescope",
-          "startedAt": "2026-06-11T02:35:02.826Z",
-          "lastActiveAt": "2026-11-18T03:28:14.779Z",
-          "state": "parked",
-          "stateDetail": "no activity for 32 days",
-          "events": 335,
-          "subagents": 2,
-          "work": {
-            "toolCalls": 94,
-            "edits": 58,
-            "filesTouched": 18,
-            "commands": 13,
-            "reads": 21,
-            "testRuns": 5,
-            "operateRuns": 0,
-            "activeMinutes": 24
-          }
-        },
-        {
           "id": "66a7fa5b-4aef-4291-ab7d-9cbae1d23e82",
           "title": "Running mix project viability",
           "titleSource": "custom",
@@ -836,9 +835,9 @@
           "worktree": "running-mix-project-review-94ee01",
           "branch": "claude/running-mix-project-review-94ee01",
           "startedAt": "2026-09-27T19:12:25.213Z",
-          "lastActiveAt": "2026-11-18T03:28:14.779Z",
+          "lastActiveAt": "2026-12-13T22:56:24.424Z",
           "state": "parked",
-          "stateDetail": "no activity for 32 days",
+          "stateDetail": "no activity for 7 days",
           "events": 173,
           "subagents": 1,
           "work": {
@@ -895,8 +894,8 @@
       "branch": "main",
       "dirty": 60,
       "state": "parked",
-      "stateDetail": "no activity for 32 days",
-      "lastActiveAt": "2026-11-18T03:28:14.779Z",
+      "stateDetail": "no activity for 7 days",
+      "lastActiveAt": "2026-12-13T22:56:24.497Z",
       "sessions": [
         {
           "id": "1cc1132e-e42a-40d1-ac69-df6d1a30aadd",
@@ -905,9 +904,9 @@
           "worktree": "objective-boyd-c57558",
           "branch": "claude/objective-boyd-c57558",
           "startedAt": "2026-06-09T23:21:06.245Z",
-          "lastActiveAt": "2026-11-18T03:28:14.779Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
           "state": "parked",
-          "stateDetail": "no activity for 32 days",
+          "stateDetail": "no activity for 7 days",
           "events": 17,
           "subagents": 0,
           "work": {
@@ -956,20 +955,20 @@
       ],
       "branch": "main",
       "dirty": 2,
-      "state": "parked",
-      "stateDetail": "no activity for 28 days",
-      "lastActiveAt": "2026-11-22T15:15:08.349Z",
+      "state": "waiting",
+      "stateDetail": "turn finished — a human decides next",
+      "lastActiveAt": "2026-12-20T22:28:00.670Z",
       "sessions": [
         {
-          "id": "3f3a9d10-724c-4277-8e4d-ab108b432763",
+          "id": "d4a58014-470e-476e-ab3f-aef14af9ee3c",
           "title": "untitled session",
           "titleSource": "prompt",
           "worktree": "curator",
           "branch": "HEAD",
-          "startedAt": "2026-11-22T15:15:07.621Z",
-          "lastActiveAt": "2026-11-22T15:15:08.349Z",
-          "state": "parked",
-          "stateDetail": "no activity for 28 days",
+          "startedAt": "2026-12-20T22:27:59.911Z",
+          "lastActiveAt": "2026-12-20T22:28:00.670Z",
+          "state": "waiting",
+          "stateDetail": "turn finished — a human decides next",
           "events": 25,
           "subagents": 0,
           "work": {
@@ -984,15 +983,15 @@
           }
         },
         {
-          "id": "053cc684-4b9f-4922-ad0d-a764a24ee954",
+          "id": "1d8816e8-16de-4b1b-ad98-246dc36d0ddd",
           "title": "untitled session",
           "titleSource": "prompt",
           "worktree": "curator",
           "branch": "HEAD",
-          "startedAt": "2026-11-22T15:15:05.953Z",
-          "lastActiveAt": "2026-11-22T15:15:06.775Z",
-          "state": "parked",
-          "stateDetail": "no activity for 28 days",
+          "startedAt": "2026-12-20T22:27:58.341Z",
+          "lastActiveAt": "2026-12-20T22:27:58.973Z",
+          "state": "waiting",
+          "stateDetail": "turn finished — a human decides next",
           "events": 25,
           "subagents": 0,
           "work": {
@@ -1007,15 +1006,15 @@
           }
         },
         {
-          "id": "7bf63d9e-8031-4928-8880-8c6a5688c2bf",
+          "id": "97accc52-58f7-453a-93a8-21f453a6622f",
           "title": "untitled session",
           "titleSource": "prompt",
           "worktree": "curator",
           "branch": "HEAD",
-          "startedAt": "2026-11-22T15:15:04.427Z",
-          "lastActiveAt": "2026-11-22T15:15:05.209Z",
-          "state": "parked",
-          "stateDetail": "no activity for 28 days",
+          "startedAt": "2026-12-20T22:27:56.336Z",
+          "lastActiveAt": "2026-12-20T22:27:57.313Z",
+          "state": "waiting",
+          "stateDetail": "turn finished — a human decides next",
           "events": 25,
           "subagents": 0,
           "work": {
@@ -1030,15 +1029,15 @@
           }
         },
         {
-          "id": "a556deba-0b75-4521-ae37-23d516c46dce",
+          "id": "a1af2745-0486-4510-83f8-2e9960a5f2c7",
           "title": "untitled session",
           "titleSource": "prompt",
           "worktree": "curator",
           "branch": "HEAD",
-          "startedAt": "2026-11-22T15:15:02.677Z",
-          "lastActiveAt": "2026-11-22T15:15:03.496Z",
-          "state": "parked",
-          "stateDetail": "no activity for 28 days",
+          "startedAt": "2026-12-20T22:27:54.179Z",
+          "lastActiveAt": "2026-12-20T22:27:55.120Z",
+          "state": "waiting",
+          "stateDetail": "turn finished — a human decides next",
           "events": 25,
           "subagents": 0,
           "work": {
@@ -1050,28 +1049,6 @@
             "testRuns": 0,
             "operateRuns": 0,
             "activeMinutes": 0
-          }
-        },
-        {
-          "id": "3700d8b7-673d-45a9-8e3d-76b63065c4ae",
-          "title": "untitled session",
-          "titleSource": "prompt",
-          "branch": "site/projects-merge-and-dj-console",
-          "startedAt": "2026-06-11T10:57:07.731Z",
-          "lastActiveAt": "2026-11-18T03:28:14.779Z",
-          "state": "parked",
-          "stateDetail": "no activity for 32 days",
-          "events": 964,
-          "subagents": 5,
-          "work": {
-            "toolCalls": 294,
-            "edits": 97,
-            "filesTouched": 20,
-            "commands": 30,
-            "reads": 19,
-            "testRuns": 7,
-            "operateRuns": 0,
-            "activeMinutes": 108
           }
         },
         {
@@ -1080,9 +1057,9 @@
           "titleSource": "prompt",
           "branch": "site/landing-umph",
           "startedAt": "2026-06-12T05:27:51.309Z",
-          "lastActiveAt": "2026-11-18T03:28:14.779Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
           "state": "parked",
-          "stateDetail": "no activity for 32 days",
+          "stateDetail": "no activity for 7 days",
           "events": 702,
           "subagents": 0,
           "work": {
@@ -1097,14 +1074,85 @@
           }
         },
         {
+          "id": "9573bf77-c9d4-4970-a0b0-a85a706d7635",
+          "title": "Website UI and documentation updates",
+          "titleSource": "custom",
+          "branch": "main",
+          "startedAt": "2026-07-09T23:35:02.313Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 226,
+          "subagents": 0,
+          "work": {
+            "toolCalls": 63,
+            "edits": 7,
+            "filesTouched": 4,
+            "commands": 32,
+            "reads": 11,
+            "testRuns": 3,
+            "operateRuns": 2,
+            "activeMinutes": 8,
+            "operateUnits": {
+              "mirror pass": 2
+            }
+          },
+          "prUrl": "https://github.com/geogoesbeepboop/me-2/pull/10",
+          "prNumber": 10
+        },
+        {
+          "id": "e2c85ff1-aa23-479b-90ec-e6f7e75dde32",
+          "title": "untitled session",
+          "titleSource": "prompt",
+          "branch": "site/projects-merge-and-dj-console",
+          "startedAt": "2026-06-11T07:48:04.068Z",
+          "lastActiveAt": "2026-12-13T22:56:24.497Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 453,
+          "subagents": 1,
+          "work": {
+            "toolCalls": 144,
+            "edits": 59,
+            "filesTouched": 7,
+            "commands": 29,
+            "reads": 8,
+            "testRuns": 4,
+            "operateRuns": 0,
+            "activeMinutes": 37
+          }
+        },
+        {
+          "id": "3700d8b7-673d-45a9-8e3d-76b63065c4ae",
+          "title": "untitled session",
+          "titleSource": "prompt",
+          "branch": "site/projects-merge-and-dj-console",
+          "startedAt": "2026-06-11T10:57:07.731Z",
+          "lastActiveAt": "2026-12-13T22:56:24.424Z",
+          "state": "parked",
+          "stateDetail": "no activity for 7 days",
+          "events": 964,
+          "subagents": 5,
+          "work": {
+            "toolCalls": 294,
+            "edits": 97,
+            "filesTouched": 20,
+            "commands": 30,
+            "reads": 19,
+            "testRuns": 7,
+            "operateRuns": 0,
+            "activeMinutes": 108
+          }
+        },
+        {
           "id": "55b4201f-3130-4561-8346-2e7141c5c450",
           "title": "untitled session",
           "titleSource": "prompt",
           "branch": "site/landing-umph",
           "startedAt": "2026-06-26T04:37:20.797Z",
-          "lastActiveAt": "2026-11-18T03:28:14.779Z",
+          "lastActiveAt": "2026-12-13T22:56:24.424Z",
           "state": "parked",
-          "stateDetail": "no activity for 32 days",
+          "stateDetail": "no activity for 7 days",
           "events": 701,
           "subagents": 2,
           "work": {
@@ -1124,9 +1172,9 @@
           "titleSource": "prompt",
           "branch": "site/landing-umph",
           "startedAt": "2026-06-12T08:35:34.476Z",
-          "lastActiveAt": "2026-11-18T03:28:14.779Z",
+          "lastActiveAt": "2026-12-13T22:56:24.424Z",
           "state": "parked",
-          "stateDetail": "no activity for 32 days",
+          "stateDetail": "no activity for 7 days",
           "events": 478,
           "subagents": 1,
           "work": {
@@ -1149,9 +1197,9 @@
           "titleSource": "prompt",
           "branch": "main",
           "startedAt": "2026-06-10T15:48:28.355Z",
-          "lastActiveAt": "2026-11-18T03:28:14.779Z",
+          "lastActiveAt": "2026-12-13T22:56:24.424Z",
           "state": "parked",
-          "stateDetail": "no activity for 32 days",
+          "stateDetail": "no activity for 7 days",
           "events": 357,
           "subagents": 0,
           "work": {
@@ -1168,41 +1216,14 @@
           "prNumber": 2
         },
         {
-          "id": "9573bf77-c9d4-4970-a0b0-a85a706d7635",
-          "title": "Website UI and documentation updates",
-          "titleSource": "custom",
-          "branch": "main",
-          "startedAt": "2026-07-09T23:35:02.313Z",
-          "lastActiveAt": "2026-11-18T03:28:14.779Z",
-          "state": "parked",
-          "stateDetail": "no activity for 32 days",
-          "events": 226,
-          "subagents": 0,
-          "work": {
-            "toolCalls": 63,
-            "edits": 7,
-            "filesTouched": 4,
-            "commands": 32,
-            "reads": 11,
-            "testRuns": 3,
-            "operateRuns": 2,
-            "activeMinutes": 8,
-            "operateUnits": {
-              "mirror pass": 2
-            }
-          },
-          "prUrl": "https://github.com/geogoesbeepboop/me-2/pull/10",
-          "prNumber": 10
-        },
-        {
           "id": "a674992f-ed8a-403a-a4ee-d805826b8d3a",
           "title": "untitled session",
           "titleSource": "prompt",
           "branch": "main",
           "startedAt": "2026-07-06T16:22:41.644Z",
-          "lastActiveAt": "2026-11-18T03:28:14.779Z",
+          "lastActiveAt": "2026-12-13T22:56:24.424Z",
           "state": "parked",
-          "stateDetail": "no activity for 32 days",
+          "stateDetail": "no activity for 7 days",
           "events": 546,
           "subagents": 6,
           "work": {
@@ -1217,34 +1238,30 @@
           },
           "prUrl": "https://github.com/geogoesbeepboop/me-2/pull/5",
           "prNumber": 5
-        },
-        {
-          "id": "d658fa18-b010-4bba-acca-6d1e49e6b6a8",
-          "title": "untitled session",
-          "titleSource": "prompt",
-          "branch": "site/landing-umph",
-          "startedAt": "2026-06-12T07:23:10.506Z",
-          "lastActiveAt": "2026-11-18T03:28:14.779Z",
-          "state": "parked",
-          "stateDetail": "no activity for 32 days",
-          "events": 1761,
-          "subagents": 3,
-          "work": {
-            "toolCalls": 520,
-            "edits": 214,
-            "filesTouched": 40,
-            "commands": 77,
-            "reads": 39,
-            "testRuns": 10,
-            "operateRuns": 9,
-            "activeMinutes": 187,
-            "operateUnits": {
-              "report": 9
-            }
-          }
         }
       ],
-      "commits": []
+      "commits": [
+        {
+          "hash": "590571c500f20624bc45b58c9a597a1788dd28ea",
+          "shortHash": "590571c",
+          "subject": "library: mirror the stacks (2026-12-20 14:27)",
+          "at": "2026-12-20T14:27:57-08:00",
+          "files": 8,
+          "ins": 3182,
+          "del": 1636,
+          "refs": "origin/site/library-sync-20261220"
+        },
+        {
+          "hash": "b68ffb7dc72d7afdefde913bcd68ce6262c5211a",
+          "shortHash": "b68ffb7",
+          "subject": "ops: file the fleet report (2026-12-20 14:27)",
+          "at": "2026-12-20T14:27:55-08:00",
+          "files": 1,
+          "ins": 165,
+          "del": 168,
+          "refs": "origin/main, origin/HEAD"
+        }
+      ]
     }
   ],
   "gateDigests": [
